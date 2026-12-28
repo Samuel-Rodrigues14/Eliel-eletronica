@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Loja e conserto | Eliel Eletrônica</title>
+    <meta
+      name="description"
+      content="Assistência técnica de teclados musicais, pedaleiras e baterias eletrônicas no Alecrim, em Natal (RN)."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="marca" href="index.html">Eliel Eletrônica</a>
+      <button
+        id="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-controls="menu-principal"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav
+        class="navegacao"
+        id="menu-principal"
+        aria-label="Navegação principal"
+      >
+        <a href="index.html">
+          <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+            <path d="m3 10 9-7 9 7M5 9v12h14V9m-9 12v-7h4v7" />
+          </svg>
+          Início
+        </a>
+        <a href="#agendar">
+          <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+            <path d="m14.7 6.3 3-3a5 5 0 0 0-6.4 6.4L4 17a2.1 2.1 0 0 0 3 3l7.3-7.3a5 5 0 0 0 6.4-6.4l-3 3-3-3Z" />
+          </svg>
+          Conserto
+        </a>
+        <a href="#comprar">
+          <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+            <path d="M6 7h12l1 14H5L6 7Zm3 0a3 3 0 0 1 6 0" />
+          </svg>
+          Comprar
+        </a>
+        <a href="#contato">
+          <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+            <path d="M7 3H5a2 2 0 0 0-2 2 16 16 0 0 0 16 16 2 2 0 0 0 2-2v-2l-5-2-2 3a13 13 0 0 1-6-6l3-2-2-5Z" />
+          </svg>
+          Contato
+        </a>
+      </nav>
+      <button id="abrir" type="button">
+        <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+          <path d="M3 4h2l2.4 11.4a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L22 8H6m5 13h.01M18 21h.01" />
+        </svg>
+        Pedido (<span id="qtd" aria-live="polite" aria-atomic="true">0</span>)
+      </button>
+    </header>
+    <main>
+      <section id="agendar">
+        <p class="eyebrow">Assistência técnica · Alecrim, Natal/RN</p>
+        <h2>Agende seu conserto</h2>
+        <p>
+          Conte o que está acontecendo. A loja confirma o dia pelo WhatsApp.
+        </p>
+        <form id="form" class="grade">
+          <div>
+            <label
+              >Instrumento<select id="inst">
+                <option>Teclado</option>
+                <option>Pedaleira</option>
+                <option>Bateria eletrônica</option>
+                <option>Outro</option>
+              </select></label
+            >
+            <label>Marca e modelo<input id="modelo" required /></label>
+            <label
+              >Defeito<textarea id="defeito" rows="3" required></textarea>
+            </label>
+            <div class="horas" id="chips"></div>
+            <p
+              id="aviso-defeito"
+              class="feedback-inline"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            ></p>
+          </div>
+          <div class="agenda">
+            <label
+              >Seu nome<input id="nome" required autocomplete="name"
+            /></label>
+            <label>Data desejada<input type="date" id="data" required /></label>
+            <fieldset>
+              <legend>Período</legend>
+              <div class="horas" id="horas"></div>
+            </fieldset>
+            <a
+              class="zap"
+              id="marcar"
+              href="#agendar"
+              target="_blank"
+              rel="noopener"
+              >Enviar pelo WhatsApp</a
+            >
+            <p id="aviso" role="status"></p>
+          </div>
+        </form>
+      </section>
+      <section id="comprar">
+        <p class="eyebrow">Seleção da loja</p>
+        <h2>Instrumentos e equipamentos</h2>
+        <p class="section-lede">
+          Consulte disponibilidade e condições diretamente com a loja.
+        </p>
+        <div class="grade">
+          <figure class="promo">
+            <img
+              alt="Promoção da pedaleira BOSS ME-70 por R$ 1.499,99"
+              src="img/promo-me70.jpg"
+              width="1100"
+              height="825"
+            />
+          </figure>
+          <div class="produto-info">
+            <h3>Pedaleira BOSS ME-70</h3>
+            <p>
+              Multiefeitos para guitarra com tecnologia COSM, pedal de expressão
+              e quatro chaves: Comp, OD/DS, Mod e Delay.
+            </p>
+            <p class="preco">R$ 1.499,99</p>
+            <button class="zap" data-add="4">Adicionar ao pedido</button>
+            <h3 style="margin-top: 32px">Teclados</h3>
+            <p>
+              Diga o modelo ou quanto quer gastar. A loja informa o que há
+              disponível.
+            </p>
+            <label>O que você procura<input id="busca" /></label>
+            <button class="zap" data-add="5">Adicionar ao pedido</button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>O que dizem os clientes</h2>
+        <div class="grade">
+          <blockquote>
+            “Excelente profissional, e serviços de qualidade e preços baixo!”
+          </blockquote>
+          <blockquote>
+            “Serviço de qualidade e excelência, ótimo profissional!!!!!!”
+          </blockquote>
+          <blockquote>
+            “É paciente ao tirar todas as dúvidas do cliente.”
+          </blockquote>
+        </div>
+      </section>
+      <section id="contato">
+        <h2>Onde estamos</h2>
+        <div class="grade">
+          <div class="contato-info">
+            <p>
+              Rua Presidente José Bento, 577<br />Alecrim, Natal, RN<br />CEP
+              59037-060
+            </p>
+            <p><a href="tel:+5584988564994">(84) 98856-4994</a></p>
+            <a
+              class="zap"
+              href="https://www.google.com/maps/dir/?api=1&destination=-5.798563,-35.219063"
+              target="_blank"
+              rel="noopener"
+              >Traçar rota</a
+            >
+            <p>Confirme o horário de atendimento antes de ir.</p>
+          </div>
+          <div class="mapa" id="mapa">
+            <div>
+              <b>Eliel Eletrônica</b><br />Plus Code 6Q2J+H9, Alecrim<br /><a
+                href="https://www.google.com/maps/search/?api=1&query=-5.798563,-35.219063"
+                target="_blank"
+                rel="noopener"
+                >Abrir no Google Maps</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="marca">Eliel Eletrônica</div>
+      <p>Pedidos e agendamentos só valem depois da confirmação da loja.</p>
+      <nav class="legal-links" aria-label="Informações legais">
+        <a href="termos.html">Termos de uso</a>
+        <a href="privacidade.html">Política de privacidade</a>
+        <button type="button" id="preferencias-cookies">
+          Preferências de cookies
+        </button>
+      </nav>
+    </footer>
+    <div
+      id="feedback-site"
+      class="feedback-site"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      hidden
+    ></div>
+    <div class="flutua">
+      <a
+        class="zap verde"
+        href="https://wa.me/5584988564994?text=Ol%C3%A1!%20Vim%20pelo%20site."
+        target="_blank"
+        rel="noopener"
+        aria-label="Falar no WhatsApp"
+        ><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"
+          /></svg
+        >WhatsApp</a
+      >
+    </div>
+    <dialog id="carrinho" aria-label="Seu pedido">
+      <button id="fechar">Fechar</button>
+      <h2>Seu pedido</h2>
+      <div id="itens"></div>
+      <form id="pedido">
+        <label>Nome<input id="cliente" required autocomplete="name" /></label>
+        <label
+          >Pagamento preferido<select id="pg">
+            <option>Pix</option>
+            <option>Cartão</option>
+            <option>Dinheiro</option>
+          </select></label
+        >
+        <a
+          class="zap"
+          id="concluir"
+          href="#comprar"
+          target="_blank"
+          rel="noopener"
+          >Enviar pedido pelo WhatsApp</a
+        >
+      </form>
+    </dialog>
+    <aside
+      class="cookie-banner"
+      id="cookie-banner"
+      aria-labelledby="cookie-titulo"
+      hidden
+    >
+      <div>
+        <h2 id="cookie-titulo">Cookies e conteúdo externo</h2>
+        <p>
+          Usamos armazenamento local para manter seu pedido e esta preferência.
+          O mapa do Google só será carregado se você permitir; o Google poderá
+          tratar dados do dispositivo conforme as próprias políticas.
+        </p>
+        <a href="privacidade.html">Leia a política de privacidade</a>
+      </div>
+      <div class="cookie-acoes">
+        <button type="button" id="cookies-essenciais">
+          Só necessários
+        </button>
+        <button type="button" class="cookie-aceitar" id="cookies-mapa">
+          Permitir mapa do Google
+        </button>
+      </div>
+    </aside>
+    <script src="js/principal.js"></script>
+    <script src="js/cookies.js"></script>
+  
+    <section class="eliel-chat" id="eliel-chat" aria-label="Atendimento virtual">
+      <button class="eliel-chat-toggle" id="eliel-chat-toggle" type="button"
+        aria-expanded="false" aria-controls="eliel-chat-panel">
+        <span class="chat-toggle-icon" aria-hidden="true">✦</span>
+        <span>Falar com a Eliel IA</span>
+      </button>
+      <div class="eliel-chat-panel" id="eliel-chat-panel" hidden>
+        <div class="eliel-chat-head">
+          <div class="eliel-chat-avatar" aria-hidden="true">E</div>
+          <div class="eliel-chat-heading">
+            <strong>Eliel IA</strong>
+            <small>Assistente virtual · Eliel Eletrônica</small>
+          </div>
+          <button class="eliel-chat-close" id="eliel-chat-close" type="button" aria-label="Fechar atendimento">×</button>
+        </div>
+        <div class="eliel-chat-notice">
+          Sou uma assistente virtual. Não fecho diagnósticos nem confirmo orçamento ou agendamento.
+          As mensagens enviadas aqui são processadas por um serviço de IA. Não envie dados sensíveis.
+        </div>
+        <div class="eliel-chat-messages" id="eliel-chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+          <div class="eliel-chat-message bot">Olá! 👋 Sou a Eliel IA. Posso ajudar com teclados, pedaleiras e baterias eletrônicas. Qual equipamento você precisa consertar?</div>
+        </div>
+        <form class="eliel-chat-form" id="eliel-chat-form">
+          <label class="sr-only" for="eliel-chat-input">Digite sua mensagem</label>
+          <textarea id="eliel-chat-input" rows="1" maxlength="1200" placeholder="Escreva sua dúvida..." required></textarea>
+          <button type="submit" id="eliel-chat-send" aria-label="Enviar mensagem">➤</button>
+        </form>
+        <div class="eliel-chat-footer">
+          <span id="eliel-chat-status">Atendimento virtual</span>
+          <a id="eliel-chat-whatsapp" href="https://wa.me/5584988564994?text=Ol%C3%A1!%20Vim%20pelo%20chat%20da%20Eliel%20IA." target="_blank" rel="noopener">Falar com uma pessoa no WhatsApp ↗</a>
+        </div>
+      </div>
+    </section>
+    <script src="js/eliel-chat.js" defer></script>
+
+  </body>
+</html>

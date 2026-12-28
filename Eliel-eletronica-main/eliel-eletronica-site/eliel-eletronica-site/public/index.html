@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Eliel Eletrônica | Assistência técnica musical</title>
+    <meta
+      name="description"
+      content="Assistência técnica de teclados musicais, pedaleiras e baterias eletrônicas no Alecrim, em Natal (RN)."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="tampa" id="topo">
+        <div class="hero">
+          <div>
+            <p class="eyebrow">Assistência técnica · Natal, RN</p>
+            <h1>Conserto de teclados, pedaleiras e baterias eletrônicas</h1>
+            <p>
+              Eliel Eletrônica, na Rua Presidente José Bento, 577, Alecrim, Natal/RN. Traga seu equipamento para avaliação técnica.
+            </p>
+            <div class="ctas">
+              <a class="zap ouro" href="principal.html">Entrar no site</a
+              ><a
+                class="zap verde"
+                href="https://wa.me/5584988564994?text=Ol%C3%A1!%20Vim%20pelo%20site."
+                target="_blank"
+                rel="noopener"
+                >Chamar no WhatsApp</a
+              ><a class="zap contorno" href="principal.html#agendar"
+                >Agendar conserto</a
+              >
+            </div>
+            <p class="nota">
+              <span aria-hidden="true">★★★★★</span> 4,9 em 26 avaliações no
+              Google
+            </p>
+          </div>
+          <img
+            class="logo"
+            alt="Eliel Eletrônica, assistência técnica de instrumentos musicais"
+            src="img/logo.jpg"
+            width="320"
+            height="320"
+          />
+        </div>
+        <div class="pedais" id="pedais"></div>
+        <div class="feltro"></div>
+        <div class="teclado" id="teclado"></div>
+        <small
+          >Ligue um pedal e toque as teclas, ou use as letras de A a K.</small
+        >
+      </div>
+    </main>
+    <footer>
+      <div class="marca">Eliel Eletrônica</div>
+      <nav class="legal-links" aria-label="Informações legais">
+        <a href="termos.html">Termos de uso</a>
+        <a href="privacidade.html">Política de privacidade</a>
+        <button type="button" id="preferencias-cookies">
+          Preferências de cookies
+        </button>
+      </nav>
+    </footer>
+    <div
+      id="feedback-site"
+      class="feedback-site"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      hidden
+    ></div>
+    <div class="flutua">
+      <a
+        class="zap verde"
+        href="https://wa.me/5584988564994?text=Ol%C3%A1!%20Vim%20pelo%20site."
+        target="_blank"
+        rel="noopener"
+        aria-label="Falar no WhatsApp"
+        ><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"
+          /></svg
+        >WhatsApp</a
+      >
+    </div>
+    <aside
+      class="cookie-banner"
+      id="cookie-banner"
+      aria-labelledby="cookie-titulo"
+      hidden
+    >
+      <div>
+        <h2 id="cookie-titulo">Cookies e conteúdo externo</h2>
+        <p>
+          Usamos armazenamento local para manter seu pedido e esta preferência.
+          O mapa do Google só será carregado se você permitir; o Google poderá
+          tratar dados do dispositivo conforme as próprias políticas.
+        </p>
+        <a href="privacidade.html">Leia a política de privacidade</a>
+      </div>
+      <div class="cookie-acoes">
+        <button type="button" id="cookies-essenciais">
+          Só necessários
+        </button>
+        <button type="button" class="cookie-aceitar" id="cookies-mapa">
+          Permitir mapa do Google
+        </button>
+      </div>
+    </aside>
+    <script src="https://cdn.jsdelivr.net/npm/tone@15.1.22/build/Tone.js"></script>
+    <script src="js/hero.js"></script>
+    <script src="js/cookies.js"></script>
+  
+    <section class="eliel-chat" id="eliel-chat" aria-label="Atendimento virtual">
+      <button class="eliel-chat-toggle" id="eliel-chat-toggle" type="button"
+        aria-expanded="false" aria-controls="eliel-chat-panel">
+        <span class="chat-toggle-icon" aria-hidden="true">✦</span>
+        <span>Falar com a Eliel IA</span>
+      </button>
+      <div class="eliel-chat-panel" id="eliel-chat-panel" hidden>
+        <div class="eliel-chat-head">
+          <div class="eliel-chat-avatar" aria-hidden="true">E</div>
+          <div class="eliel-chat-heading">
+            <strong>Eliel IA</strong>
+            <small>Assistente virtual · Eliel Eletrônica</small>
+          </div>
+          <button class="eliel-chat-close" id="eliel-chat-close" type="button" aria-label="Fechar atendimento">×</button>
+        </div>
+        <div class="eliel-chat-notice">
+          Sou uma assistente virtual. Não fecho diagnósticos nem confirmo orçamento ou agendamento.
+          As mensagens enviadas aqui são processadas por um serviço de IA. Não envie dados sensíveis.
+        </div>
+        <div class="eliel-chat-messages" id="eliel-chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+          <div class="eliel-chat-message bot">Olá! 👋 Sou a Eliel IA. Posso ajudar com teclados, pedaleiras e baterias eletrônicas. Qual equipamento você precisa consertar?</div>
+        </div>
+        <form class="eliel-chat-form" id="eliel-chat-form">
+          <label class="sr-only" for="eliel-chat-input">Digite sua mensagem</label>
+          <textarea id="eliel-chat-input" rows="1" maxlength="1200" placeholder="Escreva sua dúvida..." required></textarea>
+          <button type="submit" id="eliel-chat-send" aria-label="Enviar mensagem">➤</button>
+        </form>
+        <div class="eliel-chat-footer">
+          <span id="eliel-chat-status">Atendimento virtual</span>
+          <a id="eliel-chat-whatsapp" href="https://wa.me/5584988564994?text=Ol%C3%A1!%20Vim%20pelo%20chat%20da%20Eliel%20IA." target="_blank" rel="noopener">Falar com uma pessoa no WhatsApp ↗</a>
+        </div>
+      </div>
+    </section>
+    <script src="js/eliel-chat.js" defer></script>
+
+  </body>
+</html>

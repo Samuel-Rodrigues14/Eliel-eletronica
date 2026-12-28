@@ -1,0 +1,7 @@
+[build]
+  base = "eliel-eletronica-site/eliel-eletronica-site"
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
